@@ -6,8 +6,11 @@ Find more information about [Windows @ Home.](https://en.wikipedia.org/wiki/Inte
 
 ### Windows @ Home compliant devices
 The below sample table provides the list of devices compliant to Windows @ Home. 
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
 
-
-to submit your test results.  
+[Click here ](https://github.com/drkgit/drk_Repository1)to submit your test results.  
 
 ### Feedback
