@@ -11,6 +11,6 @@ Device | Month, Year
 Philips Bulb | August, 2016
 LG Refrigerator | September, 2016
 
-[Click here ](https://github.com/drkgit/drk_Repository1)to submit your test results.  
+[Click here ](https://github.com/drkgit/drk_Repository1/wiki/Upload-Test-Reults)to submit your test results.  
 
 ### Feedback
