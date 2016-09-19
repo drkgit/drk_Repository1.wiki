@@ -3,7 +3,7 @@ Find more information about the [Windows @ Home](https://github.com/drkgit/drk_R
 
 ![Sample picture of Windows @ Home automation](https://github.com/drkgit/drk_Repository1/blob/master/Wiki.png)
 
-### Windows @ Home compliant devices
+### Sample Windows @ Home compliant devices
 The below sample table provides the list of devices compliant to Windows @ Home. 
 
 Device | Month, Year
