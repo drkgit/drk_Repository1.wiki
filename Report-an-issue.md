@@ -1,1 +1,1 @@
-Please [https://github.com/drkgit/drk_Repository1/issues](click here) to report an issue.
+Please [click here](https://github.com/drkgit/drk_Repository1/wiki/Report-an-issue) to report an issue.
