@@ -1,0 +1,1 @@
+Please [click here](https://github.com/drkgit/drk_Repository1/tree/master/Results) to find the list of Windows @ Home compliant devices.
