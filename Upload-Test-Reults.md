@@ -1,0 +1,1 @@
+Test results of the devices tested against the public test tools can be uploaded [here](https://github.com/drkgit/drk_Repository1/tree/master/Results)
