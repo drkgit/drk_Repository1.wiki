@@ -1,4 +1,4 @@
-Welcome to the Windows @ Home Testing Repository. This repository contains a set of open source tools that will allow developers, pro consumers, and companies to test their devices and identify deficiencies against Windows at Home. 
+Welcome to the sample Windows @ Home Testing Repository. This repository contains a set of open source tools that will allow developers, pro consumers, and companies to test their devices and identify deficiencies against Windows at Home. 
 Find more information about the [Windows @ Home](https://github.com/drkgit/drk_Repository1)
 
 ![W@H](https://github.com/drkgit/drk_Repository1/blob/master/Wiki.png)
